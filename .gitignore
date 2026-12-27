@@ -1,0 +1,15 @@
+# raw downloads can be huge - re-create them with `python -m src.extract`
+data/raw/*
+!data/raw/.gitkeep
+# keep the small extract_meta.json (query + totalCount + date) for reproducibility
+!data/raw/extract_meta.json
+*.db
+*.sqlite
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,207 @@
+{
+  "rows_raw": 96113,
+  "cols_raw": 29,
+  "unique_ids_raw": 96113,
+  "duplicates_removed": 0,
+  "rows_after_dedupe": 96113,
+  "phase_value_counts_raw": {
+    "PHASE2": 48078,
+    "PHASE3": 28479,
+    "PHASE1|PHASE2": 13784,
+    "PHASE2|PHASE3": 5772
+  },
+  "phase_unmatched_values": [],
+  "rows_phase_unmatched": 0,
+  "rows_phase_out_of_scope": 13784,
+  "rows_not_interventional": 0,
+  "rows_start_before_2010": 0,
+  "rows_after_scope": 82329,
+  "null_pct_before_drop": {
+    "why_stopped": 0.8737,
+    "start_date_type": 0.2362,
+    "condition_mesh": 0.1608,
+    "completion_date_type": 0.0098,
+    "completion_date": 0.0096,
+    "official_title": 0.009,
+    "primary_purpose": 0.0035,
+    "intervention_model": 0.0014,
+    "allocation": 0.0014,
+    "masking": 0.0012,
+    "enrollment_type": 0.0006,
+    "enrollment": 0.0005,
+    "primary_completion_date_type": 0.0004,
+    "primary_completion_date": 0.0004,
+    "conditions": 0.0,
+    "sponsor_class": 0.0,
+    "sponsor_name": 0.0,
+    "intervention_types": 0.0,
+    "intervention_type": 0.0,
+    "has_results": 0.0,
+    "n_sites": 0.0,
+    "nct_id": 0.0,
+    "brief_title": 0.0,
+    "phases": 0.0,
+    "study_type": 0.0,
+    "last_update_post_date": 0.0,
+    "first_submit_date": 0.0,
+    "start_date": 0.0,
+    "overall_status": 0.0,
+    "phase_std": 0.0
+  },
+  "dropped_columns": [],
+  "protected_high_null_columns": [
+    {
+      "column": "why_stopped",
+      "null_pct": 87.4
+    }
+  ],
+  "month_only_dates": {
+    "start_date": 25287,
+    "primary_completion_date": 29837,
+    "completion_date": 29506,
+    "first_submit_date": 0,
+    "last_update_post_date": 0
+  },
+  "rows_missing_start_date": 0,
+  "invalid_durations_set_null": {
+    "trial_duration_days": 62,
+    "enrollment_duration_days": 26
+  },
+  "duration_missing_before_imputation": {
+    "trial_duration_days": 855,
+    "enrollment_duration_days": 58
+  },
+  "median_by_phase": {
+    "trial_duration_days": {
+      "PHASE2": 990.0,
+      "PHASE2_3": 838.5,
+      "PHASE3": 914.0
+    },
+    "enrollment_duration_days": {
+      "PHASE2": 757.0,
+      "PHASE2_3": 719.0,
+      "PHASE3": 756.0
+    }
+  },
+  "values_imputed": {
+    "trial_duration_days": 855,
+    "enrollment_duration_days": 58
+  },
+  "ta_coverage_pct": 97.5,
+  "ta_counts": {
+    "Oncology": 29274,
+    "Infectious Disease": 8644,
+    "Neurology": 6334,
+    "Cardiovascular": 5149,
+    "Endocrine/Metabolic": 4398,
+    "Psychiatry": 4153,
+    "Immunology/Rheumatology": 3047,
+    "Gastroenterology/Hepatology": 3005,
+    "Dermatology": 2762,
+    "Respiratory": 2481,
+    "Other": 2052,
+    "Pain/Anesthesia": 1899,
+    "Musculoskeletal": 1764,
+    "Nephrology/Urology": 1718,
+    "Hematology": 1714,
+    "Ophthalmology": 1581,
+    "Women's Health/Reproductive": 1442,
+    "ENT/Dental": 912
+  },
+  "unmapped_condition_examples": {
+    "nsclc": 72,
+    "healthy": 62,
+    "aging": 35,
+    "glabellar frown lines": 34,
+    "glabellar lines": 29,
+    "critical illness": 21,
+    "healthy volunteers": 19,
+    "lateral canthal lines": 18,
+    "supplementation": 13,
+    "dentin hypersensitivity": 12,
+    "prurigo nodularis": 12,
+    "subcutaneous fat": 11,
+    "stress": 11,
+    "weight loss": 11,
+    "crow s feet": 10,
+    "dlbcl": 10,
+    "cannabis use disorder": 10,
+    "inflammation": 10,
+    "crow s feet lines": 10,
+    "hcc": 9,
+    "gne myopathy": 8,
+    "immunotherapy": 8,
+    "sclc": 8,
+    "ivf": 8,
+    "dentin sensitivity": 8,
+    "sclc extensive stage": 8,
+    "aml": 8,
+    "physical activity": 8,
+    "colonoscopy": 8,
+    "oxidative stress": 7,
+    "neoadjuvant therapy": 7,
+    "richter syndrome": 7,
+    "motion sickness": 7,
+    "healthy subjects": 7,
+    "frailty": 7,
+    "sport": 7,
+    "healthy participants": 6,
+    "cll sll": 6,
+    "familial chylomicronemia syndrome": 6,
+    "mds": 6,
+    "masseter muscle prominence": 6,
+    "safety": 6,
+    "fever": 6,
+    "facial wrinkles": 6,
+    "hot flashes": 6,
+    "moderate to severe glabellar lines": 6,
+    "carcinoid syndrome": 5,
+    "dentinal hypersensitivity": 5,
+    "dentine hypersensitivity": 5,
+    "hyperuricemia": 5
+  },
+  "stop_reason_counts": {
+    "Other": 3571,
+    "Enrollment/Accrual": 3302,
+    "Business/Strategic": 1712,
+    "Safety": 1029,
+    "Efficacy/Futility": 884,
+    "Funding": 837
+  },
+  "stopped_without_reason_text": 935,
+  "flow_rows_raw": 26787,
+  "flow_rows_kept": 23467,
+  "site_rows_raw": 1715473,
+  "site_rows_kept": 1589580,
+  "site_rows_with_coordinates": 1547037,
+  "rows_final": 82329,
+  "cols_final": 34,
+  "duplicate_nct_ids_final": 0,
+  "phase_std_counts": {
+    "PHASE2": 48078,
+    "PHASE3": 28479,
+    "PHASE2_3": 5772
+  },
+  "tables": {
+    "trials": {
+      "rows": 82329,
+      "cols": 34
+    },
+    "trial_conditions": {
+      "rows": 140978,
+      "cols": 3
+    },
+    "sites": {
+      "rows": 1589580,
+      "cols": 7
+    },
+    "participant_flow": {
+      "rows": 23467,
+      "cols": 4
+    },
+    "termination_reasons": {
+      "rows": 11335,
+      "cols": 3
+    }
+  }
+}

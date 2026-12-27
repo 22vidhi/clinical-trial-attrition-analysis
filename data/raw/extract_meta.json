@@ -1,0 +1,19 @@
+{
+  "api_url": "https://clinicaltrials.gov/api/v2/studies",
+  "query_params": {
+    "query.term": "AREA[StudyType]INTERVENTIONAL AND AREA[Phase](PHASE2 OR PHASE3) AND AREA[StartDate]RANGE[2010-01-01, MAX]",
+    "pageSize": 1000,
+    "countTotal": "true",
+    "format": "json"
+  },
+  "totalCount": 96113,
+  "pages_downloaded": 97,
+  "records_downloaded": 96113,
+  "unique_nct_ids": 96113,
+  "records_with_results": 26787,
+  "site_rows": 1715473,
+  "participant_flow_rows": 26787,
+  "downloaded_at_utc": "2026-12-17T12:20:22+00:00",
+  "elapsed_seconds": 428.1,
+  "test_pull": false
+}
